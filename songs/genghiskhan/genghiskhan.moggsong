@@ -1,5 +1,5 @@
-(mogg_path genghiskahn.mogg)
-(midi_path genghiskahn.mid)
+(mogg_path genghiskhan.mogg)
+(midi_path genghiskhan.mid)
 (song_info
    (length 160:0:0)  ; SHOULD BE 4 LESS THAN ACTUAL
    (countin 2)
