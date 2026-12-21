@@ -1,5 +1,5 @@
-(mogg_path okenf.mogg)
-(midi_path okenf.mid)
+(mogg_path oakenf.mogg)
+(midi_path oakenf.mid)
 (song_info
    (length 96:0:0)  ; SHOULD BE 4 LESS THAN ACTUAL
    (countin 4)
